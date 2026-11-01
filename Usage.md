@@ -51,3 +51,5 @@ This job assumes that the previous job has compiled the aircraft plugin for all 
           name: mac_x64
           path: plugins/J3/mac_x64
 ```
+
+If this step is not necessary, the commands executed after the first one (moving the `.parcelignore` file) are not necessary.
